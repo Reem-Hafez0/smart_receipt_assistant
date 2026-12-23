@@ -6,7 +6,7 @@ Upload a receipt image, and the app reads it, extracts structured data, and lets
 
 **Live demo:** ([https://smartreceiptassistant.streamlit.app](https://smartreceiptassistant.streamlit.app/))
 
-![App screenshot](docs/screenshot-main.png)
+![App screenshot](docs/screenshot.jpeg)
 
 ---
 
