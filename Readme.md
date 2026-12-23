@@ -4,10 +4,7 @@ Turn receipt photos into answers about your spending.
 
 Upload a receipt image, and the app reads it, extracts structured data, and lets you ask questions such as *"How much did I spend on shopping in total?"* or *"What did I buy at Best Buy?"*
 
-**Live demo:** [YOUR-APP-NAME.streamlit.app](https://YOUR-APP-NAME.streamlit.app)
-&nbsp;|&nbsp; **Source:** [GitHub](https://github.com/YOUR_USERNAME/smart-receipt-assistant)
-
-> The first load may take a moment if the app was asleep. Sample receipts are preloaded, so you can try questions right away.
+**Live demo:** [YOUR-APP-NAME.streamlit.app]([https://YOUR-APP-NAME.streamlit.app](https://smartreceiptassistant.streamlit.app/))
 
 ![App screenshot](docs/screenshot-main.png)
 
