@@ -1,0 +1,180 @@
+[
+  {
+    "merchant": "SAVE-A-LOT",
+    "date": "2025-01-15",
+    "items": [
+      {
+        "name": "Milk 2% Gallon",
+        "price": 5.98
+      },
+      {
+        "name": "White Bread",
+        "price": 1.29
+      },
+      {
+        "name": "Bananas Ib",
+        "price": 1.47
+      },
+      {
+        "name": "Ground Beef 80/20",
+        "price": 4.99
+      },
+      {
+        "name": "Pasta Sauce",
+        "price": 3.58
+      },
+      {
+        "name": "Spaghetti 16oz",
+        "price": 0.99
+      },
+      {
+        "name": "Eggs Large Dozen",
+        "price": 2.09
+      },
+      {
+        "name": "Shredded Cheese",
+        "price": 3.49
+      },
+      {
+        "name": "Frozen Pizza",
+        "price": 3.99
+      },
+      {
+        "name": "Paper Towels",
+        "price": 7.98
+      },
+      {
+        "name": "Orange Juice 64oz",
+        "price": 2.99
+      },
+      {
+        "name": "Cereal Family Size",
+        "price": 3.79
+      }
+    ],
+    "subtotal": 43.33,
+    "total": 45.93,
+    "category": "groceries",
+    "needs_review": true
+  },
+  {
+    "merchant": "Best Buy",
+    "date": "2024-12-18",
+    "items": [
+      {
+        "name": "Samsung 55\u201d QLED TV",
+        "price": 649.99
+      },
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "price": 349.99
+      },
+      {
+        "name": "USB-C Cable 6ft",
+        "price": 29.98
+      },
+      {
+        "name": "SanDisk 1TB SSD",
+        "price": 89.99
+      },
+      {
+        "name": "2-Year Protection Plan",
+        "price": 119.99
+      }
+    ],
+    "subtotal": 1239.94,
+    "total": 1342.23,
+    "category": "shopping",
+    "needs_review": false
+  },
+  {
+    "merchant": "Apple Store",
+    "date": "2024-01-15",
+    "items": [
+      {
+        "name": "AirPods Pro (2nd gen)",
+        "price": 249.0
+      },
+      {
+        "name": "iPhone 15 Pro 256GB Natural Titanium",
+        "price": 1099.0
+      },
+      {
+        "name": "USB-C to Lightning Cable",
+        "price": 29.0
+      },
+      {
+        "name": "AppleCaret for iPhone 15 Pro",
+        "price": 199.0
+      }
+    ],
+    "subtotal": 1576.0,
+    "total": 1725.72,
+    "category": "shopping",
+    "needs_review": false
+  },
+  {
+    "merchant": "Amazon.com",
+    "date": "2024-11-15",
+    "items": [
+      {
+        "name": "Anker USB C Charger 20W",
+        "price": 12.99
+      },
+      {
+        "name": "Amazon Basics AA Batteries (48-Pack)",
+        "price": 18.99
+      },
+      {
+        "name": "Fire TV Stick 4K",
+        "price": 49.99
+      },
+      {
+        "name": "Echo Dot (5th Gen)",
+        "price": 49.99
+      }
+    ],
+    "subtotal": 131.96,
+    "total": 143.82,
+    "category": "shopping",
+    "needs_review": false
+  },
+  {
+    "merchant": "DOLLAR GENERAL",
+    "date": "2024-11-15",
+    "items": [
+      {
+        "name": "Tide Laundry Detersent",
+        "price": 9.95
+      },
+      {
+        "name": "Paper Towels 2-Pack",
+        "price": 7.0
+      },
+      {
+        "name": "Coca-Cola 12pk",
+        "price": 5.5
+      },
+      {
+        "name": "Snickers Bar",
+        "price": 3.75
+      },
+      {
+        "name": "Dixie Paper Plates",
+        "price": 4.25
+      },
+      {
+        "name": "AA Batteries 8pk",
+        "price": 8.95
+      },
+      {
+        "name": "Dawn Dish Soap",
+        "price": 6.5
+      }
+    ],
+    "subtotal": 45.9,
+    "total": 49.57,
+    "category": "groceries",
+    "needs_review": false
+  }
+]

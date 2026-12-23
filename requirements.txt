@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+python-dotenv
+google-genai
+pytesseract
+pillow
+chromadb
+langgraph
+pandas
+streamlit
+requests
+tokenizers>=0.21,<0.23
+streamlit==1.69.0
